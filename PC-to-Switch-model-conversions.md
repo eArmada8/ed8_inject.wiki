@@ -59,11 +59,13 @@ Final steps here. We've just gotta make the folder structure on the Switch SD ca
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/switch_tutorial_img/01_05.png)
 
-2. Navigate to your Atmosphere folder, inside you'll either have or need to make the following folder sctructure:
+2. Navigate to your Atmosphere folder, inside you'll either have or need to make the following folder structure:
 
 ```
 contents/01005420101DA000/romfs/data/asset/NX_us.zstd/
 ```
+
+*Note this folder is specific to NIS America release of Trails of Cold Steel III.  CS4 and Reverie will have a different folder name.*
 
 3. Inside the NX_us.zstd folder, place your newly converted PKG.
 
