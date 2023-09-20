@@ -73,6 +73,6 @@ contents/01005420101DA000/romfs/data/asset/NX_us.zstd/
 
 ## Test your conversion in game!
 
-Now comes the moment of truth, open up CS3 and check your handiwork. The game should boot normally and should only crash if you missed a step AFTER you load into a save. I've not found the menu to crash even if a model is messed up. Here's the result of my little exercise above, Juna in a bathing suit in the beginning of the prologue! If you run into any issues like wobbly limbs or the shader replacement fails, you can follow the PC tutorials to fix them on the Switch all the same. Otherwise, happy gaming!
+Now comes the moment of truth, open up CS3 and check your handiwork. The game should boot normally and should only crash if you missed a step AFTER you load into a save. I've not found the menu to crash even if a model is messed up. Here's the result of my little exercise above, Juna in a bathing suit in the beginning of the prologue! If you run into any issues like wobbly limbs or the shader replacement fails, you can follow [the PC tutorials](https://github.com/eArmada8/ed8pkg2gltf/wiki) to fix them on the Switch all the same. Otherwise, happy gaming!
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/switch_tutorial_img/01_07.jpg)
