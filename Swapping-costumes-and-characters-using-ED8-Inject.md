@@ -53,7 +53,7 @@ If there is a backup of the source, it will always use the backup to inject.  Th
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/basic_tutorial_img/01_07.png)
 
-Here are the commands to swap ```name```, ```default_face``` and ```face``` from Towa (C_CHR041) into Altina (C_CHR015)'s spot:
+Here are the commands to swap ```name```, ```default_face``` and ```face``` from Towa (C_CHR041) into Altina (C_CHR015)'s spot: (also the hat!)
 
 ```
 python extract_pka.py assets.pka C_CHR015.pkg
@@ -62,9 +62,13 @@ python extract_pka.py assets.pka FC_CHR015.pkg
 python extract_pka.py assets.pka C_CHR041.pkg
 python extract_pka.py assets.pka C_CHR041_FC1.pkg
 python extract_pka.py assets.pka FC_CHR041.pkg
+python extract_pka.py assets.pka C_EQU0306.pkg
+python extract_pka.py assets.pka C_EQU0307.pkg
+python extract_pka.py assets.pka FC_CHR041.pkg
 python aa_inject_model.py C_CHR041 C_CHR015
 python aa_inject_model.py C_CHR041_FC1 C_CHR015_FC1
 python aa_inject_model.py FC_CHR041 FC_CHR015
+python aa_inject_model.py C_EQU306.pkg C_EQU307.pkg
 ```
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/basic_tutorial_img/01_08.png)
