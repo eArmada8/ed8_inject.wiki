@@ -8,7 +8,7 @@ First, let's try swapping costumes!  I want to replace Juna's default Thors outf
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/basic_tutorial_img/01_01.png)
 
-1. Open tbled, and select your game (Schema Menu -> Use builtin schemas for ______).  Open {Cold Steel Game Folder}/data/text/dat_en/t_name.tbl.  Find your model.  Here I can see I want "Juna" which is C_CHR011.pkg and "Juna: Tennis" which is C_CHR011_C04.pkg  ***WARNING:** t_name.tbl has major spoilers for each game - do not carelessly browse this file if you care about spoilers!*
+1. Download and open the [tbled editor](https://git.sr.ht/~quf/tocs/tree/trunk/tbled/README.md) by Lukas Himbert, and select your game (Schema Menu -> Use builtin schemas for ______).  Open {Cold Steel Game Folder}/data/text/dat_en/t_name.tbl.  Find your model.  Here I can see I want "Juna" which is C_CHR011.pkg and "Juna: Tennis" which is C_CHR011_C04.pkg  ***WARNING:** t_name.tbl has major spoilers for each game - do not carelessly browse this file if you care about spoilers!*
 
 ![](https://github.com/eArmada8/ed8pkg2gltf/blob/main/doc/basic_tutorial_img/01_02.png)
 
