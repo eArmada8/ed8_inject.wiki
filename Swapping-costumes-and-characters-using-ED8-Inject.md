@@ -73,4 +73,4 @@ python aa_inject_model.py C_EQU306.pkg C_EQU307.pkg
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/basic_tutorial_img/01_08.png)
 
-*Note: This seems to work best when the two characters have similar skeletons (which is usually similar height +/- gender).*
+*Note: This seems to work best when the two characters have similar skeletons (which is usually similar height +/- gender).  If you want to do more challenging swaps where the skeletons really do not match well, and the models are distorted, give [customTRS](https://github.com/eArmada8/ed8pkg2gltf/wiki/Using-customTRS-to-adapt-animations-from-one-character-to-another) a try.*
