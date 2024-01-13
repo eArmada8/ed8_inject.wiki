@@ -62,7 +62,9 @@ Final steps here. We've just gotta make the folder structure on the Switch SD ca
 2. Navigate to your Atmosphere folder, inside you'll either have or need to make the following folder structure:
 
 ```
-contents/01005420101DA000/romfs/data/asset/NX_us.zstd/
+CS3: contents/01005420101DA000/romfs/data/asset/NX_us.zstd/
+CS4: unknown
+Reverie: load/01008CB0156BC000/mod/romfs/data/asset/nx/asset/ (thank you szvera)
 ```
 
 *Note this folder is specific to NIS America release of Trails of Cold Steel III.  CS4 and Reverie will have a different folder name.*
