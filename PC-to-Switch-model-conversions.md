@@ -16,15 +16,20 @@ A quick overview and some caveats before we get started. A hacked Switch with cu
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/switch_tutorial_img/01_01.png)
 
 ## Switch Assets.pka dumping
+
 This process will work with either a physical or digital copy of CS3. I used a Physical, so first step was dumping the game card to SD or emuNAND. If you have a digital copy, move to the next step. Open your homebrew channel and select DBI. On the DBI main screen, select "Install from Gamecard". You'll then have the option of dumping to Nand, SD, or Auto. You'll need just over 7GB of free space to complete this process. Select whichever you wish, it will not affect future steps. Let the process finish, and after it's complete, you can take out your game card, and then exit and reopen DBI to refresh the application list. You will NOT need to leave the game installed to play, this is ONLY to be able to dump the file we need.
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/switch_tutorial_img/01_02.jpg)
+
+*Note: I suggest taking a screenshot of the dump, as above, or copy down the 16-digit hexadecimal code of the game.  You will need that later.*
 
 Now that we have a digitized copy of CS3, we can browse the game contents easily. back on the DBI main menu, we can select "Browse installed applications", TLoH: Trails of cold steel III, then with Application highlighted press +, and Expose contents via MTP. Now we can plug the Switch into a PC and navigate to ```This PC\Switch\The Legend of Heroes: Trails of Cold Steel III\romfs\data\asset\NX```.
 
 Inside this folder, you'll find your assets.pka bundle. Copy this to your work folder. After that's done copying, you are free to back out to the Switch main menu and Archive CS3 if you want to save SD card space while using a Physical copy.
 
 ![](https://github.com/eArmada8/ed8_inject/blob/main/doc/switch_tutorial_img/01_03.png)
+
+*Note: One user, diadark, reported trouble extracting assets.pka properly with DBI, and was able to successfully dump the file with Yuzu instead.  To know if your file was dumped properly, open it in a hex editor such as [HxD](https://mh-nexus.de/en/hxd/).  The first four bytes should be* `7F F7 CF 0D`.
 
 ## PC Model Conversion
 
@@ -63,11 +68,10 @@ Final steps here. We've just gotta make the folder structure on the Switch SD ca
 
 ```
 CS3: contents/01005420101DA000/romfs/data/asset/NX_us.zstd/
-CS4: unknown
-Reverie: load/01008CB0156BC000/mod/romfs/data/asset/nx/asset/ (thank you szvera)
+CS4: contents/0100D3C010DE8000/romfs/data/asset/NX_us/
+Reverie: contents/01008CB0156BC000/romfs/data/asset/nx/asset/
 ```
-
-*Note this folder is specific to NIS America release of Trails of Cold Steel III.  CS4 and Reverie will have a different folder name.*
+*Note: These are folders for Atmosphere.  If you are using Yuzu for example, the folders will be `{ID number}/mod/romfs` instead of `{ID number}/romfs`.  Thank you to szvera for providing the ID numbers for CS4 and Reverie.  International releases may have different ID numbers.  You can always get the 16-digit number while dumping the game, as noted above.*
 
 3. Inside the NX_us.zstd folder, place your newly converted PKG.
 
